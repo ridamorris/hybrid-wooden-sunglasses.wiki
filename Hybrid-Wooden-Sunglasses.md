@@ -20,7 +20,7 @@ Wouldn’t you love to know how usually plastic things are transformed in wood? 
 
 **How to maintain these wooden hybrid sunglasses:**
 
-A really cool pair of sunglasses gets a lot of adore and wearing. The [Hybrid Wooden Sunglasses](http://breakwatershades.com/) are comparably as strong as the plastic frame ones; however sunglasses are in general delicate objects.
+A really cool pair of sunglasses gets a lot of adore and wearing. [Hybrid Wooden Sunglasses](http://breakwatershades.com/) are comparably as strong as the plastic frame ones; however sunglasses are in general delicate objects.
 * Using a soft microfiber cloth or pouch made available to eliminate oil and dust contaminants out of the wood and lenses. Microfiber pouch will defend your eyewear from dust and also scratches.
 * Wood glasses could be exposed to water, although it is recommendable minimizing contact with water and cautiously drying your sunglasses after any kind of exposure.
 * To protect from harm it is recommended to make use of the hard protective case and pouch whenever likely.
